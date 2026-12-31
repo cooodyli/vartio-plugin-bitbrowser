@@ -3,8 +3,8 @@ package main
 import (
 	"log"
 
-	"github.com/Necho-dev/vartio-plugin-bitbrowser/bitbrowser"
-	"github.com/Necho-dev/vartio/sdk"
+	"github.com/cooodyli/vartio-plugin-bitbrowser/bitbrowser"
+	"github.com/cooodyli/vartio/sdk"
 )
 
 func main() {
